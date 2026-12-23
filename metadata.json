@@ -1,0 +1,8 @@
+{
+  "name": "Komal Auntie",
+  "description": "An 18+ romantic lifestyle hub and curated WhatsApp social group directory with SEO metadata and Adsterra ad placements for European and global visitors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
